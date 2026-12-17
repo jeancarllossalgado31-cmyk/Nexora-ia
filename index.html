@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101326">
-  <meta name="description" content="Nexora AI — ferramentas inteligentes para suas ideias.">
+  <meta name="description" content="Nexora AI — espaço gratuito para planejar ideias e projetos criativos.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
   <title>Nexora AI</title>
@@ -15,7 +15,8 @@
 <section class="hero">
   <p class="eyebrow">INTELIGÊNCIA PARA CRIAR</p>
   <h1>Suas ideias.<br><span>Novas possibilidades.</span></h1>
-  <p class="muted">Um espaço para conversar, planejar conteúdos e organizar projetos com inteligência artificial.</p>
+  <p class="muted">Organize ideias, prepare prompts e planeje projetos criativos em um só lugar.</p>
+  <p class="notice"><strong>Versão gratuita de demonstração:</strong> as ferramentas de conversa e criação ainda não estão conectadas a modelos externos de IA.</p>
 </section>
 <nav class="tabs" aria-label="Ferramentas">
   <button class="tab active" data-panel="chat">Assistente</button>
@@ -24,29 +25,30 @@
   <button class="tab" data-panel="plans">Planos</button>
 </nav>
 <section id="chat" class="panel active">
-  <h2>Assistente Nexora</h2><p class="muted">Faça uma pergunta ou peça ajuda para organizar uma ideia.</p>
-  <div id="messages" class="messages"><div class="bubble bot">Olá! Sou a interface demonstrativa da Nexora. A conexão com um serviço de IA será adicionada na próxima etapa.</div></div>
-  <form id="chatForm" class="composer"><input id="prompt" placeholder="Escreva sua mensagem..." autocomplete="off" required><button>Enviar</button></form>
+  <h2>Assistente Nexora</h2><p class="muted">Use o assistente de demonstração para organizar ideias e receber modelos de planejamento.</p>
+  <div id="messages" class="messages" aria-live="polite"><div class="bubble bot">Olá! Sou o modo de demonstração da Nexora. Posso ajudar a estruturar uma ideia, um roteiro ou um projeto. Ainda não sou um modelo de IA conectado à internet.</div></div>
+  <form id="chatForm" class="composer"><input id="prompt" placeholder="Ex.: me ajude a planejar um vídeo..." autocomplete="off" required><button>Enviar</button></form>
+  <button class="secondary clear" id="clearChat" type="button">Limpar conversa</button>
 </section>
 <section id="image" class="panel">
-  <h2>Criação de imagens</h2><p class="muted">Descreva a imagem que gostaria de criar.</p>
-  <textarea placeholder="Ex.: uma paisagem futurista ao pôr do sol..."></textarea>
-  <button class="wide" id="imageDemo">Preparar ideia</button><p id="imageNote" class="note"></p>
+  <h2>Preparador de imagens</h2><p class="muted">Escreva sua ideia e transforme-a em uma descrição organizada para usar futuramente em um gerador de imagens.</p>
+  <textarea id="imagePrompt" placeholder="Ex.: uma cidade futurista ao pôr do sol, com prédios sustentáveis..."></textarea>
+  <button class="wide" id="imageDemo">Organizar descrição</button><div id="imageNote" class="result" aria-live="polite"></div>
 </section>
 <section id="video" class="panel">
-  <h2>Criação de vídeos</h2><p class="muted">Planeje um vídeo a partir de uma descrição.</p>
-  <textarea placeholder="Ex.: vídeo curto apresentando uma cafeteria..."></textarea>
-  <button class="wide" id="videoDemo">Preparar roteiro</button><p id="videoNote" class="note"></p>
+  <h2>Planejador de vídeos</h2><p class="muted">Monte um roteiro inicial. Esta ferramenta não renderiza nem gera um arquivo de vídeo.</p>
+  <textarea id="videoPrompt" placeholder="Ex.: vídeo curto apresentando uma cafeteria..."></textarea>
+  <button class="wide" id="videoDemo">Criar roteiro inicial</button><div id="videoNote" class="result" aria-live="polite"></div>
 </section>
 <section id="plans" class="panel">
-  <h2>Escolha seu plano</h2><p class="muted">Preços ilustrativos. Assinaturas e cobranças ainda não estão ativadas.</p>
+  <h2>Planos Nexora</h2><p class="muted">Valores apenas para estudo. Não existe cobrança, assinatura ou compra ativa nesta versão.</p>
   <div class="plans">
-    <article class="plan"><h3>Free</h3><strong>R$ 0</strong><p>Conheça a plataforma.</p></article>
-    <article class="plan featured"><h3>Plus</h3><strong>R$ 19,90<span>/mês</span></strong><p>Mais recursos e limites maiores, quando ativados.</p></article>
-    <article class="plan"><h3>Pro</h3><strong>R$ 39,90<span>/mês</span></strong><p>Para uso avançado, quando ativado.</p></article>
+    <article class="plan"><h3>Free</h3><strong>R$ 0</strong><p>Acesso ao protótipo e ferramentas de planejamento.</p></article>
+    <article class="plan featured"><h3>Plus</h3><strong>Em estudo</strong><p>Preço e benefícios serão definidos depois de calcular os custos dos serviços.</p></article>
+    <article class="plan"><h3>Pro</h3><strong>Em estudo</strong><p>Plano avançado ainda não disponível.</p></article>
   </div>
 </section>
-<footer>© <span id="year"></span> Nexora AI · Protótipo em desenvolvimento</footer>
+<footer>© <span id="year"></span> Nexora AI · Protótipo gratuito em desenvolvimento</footer>
 </main>
 <script src="app.js"></script>
 </body></html>

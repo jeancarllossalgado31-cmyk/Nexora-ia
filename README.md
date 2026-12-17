@@ -1,13 +1,22 @@
-# Nexora AI — protótipo web
+# Nexora AI — versão gratuita de demonstração
 
-Este é um protótipo estático responsivo, preparado para hospedagem e instalação como PWA.
+Esta versão é um protótipo estático para GitHub Pages e instalação como PWA.
 
-## Publicar no GitHub Pages
-1. Envie todos os arquivos deste projeto para a raiz do repositório.
-2. No GitHub, abra **Settings → Pages**.
-3. Em **Build and deployment**, escolha **Deploy from a branch**.
-4. Selecione a branch `main` (ou `principal`, conforme aparecer) e a pasta `/ (root)`.
-5. Salve e aguarde a publicação.
+## O que funciona nesta versão
+- Navegação entre Assistente, Imagens, Vídeos e Planos.
+- Assistente local com respostas pré-programadas para organizar ideias.
+- Preparador de descrições para imagens.
+- Planejador de roteiros em texto para vídeos.
+- Layout responsivo para celular.
 
-## Limitações importantes
-O chat é demonstrativo. Geração de imagens e vídeos, edição avançada, login, banco de dados, créditos e pagamentos ainda não estão conectados. Não coloque chaves de API neste repositório. Para IA real será necessário um backend seguro e serviços externos. Os preços na tela são apenas ilustrativos; não há cobrança ativa.
+## O que NÃO está conectado
+- Não há modelo de IA remoto ou local conectado.
+- Não gera arquivos de imagem ou vídeo.
+- Não há cadastro, autenticação, banco de dados, pagamentos ou assinaturas.
+- Os planos não cobram dinheiro; os preços estão em estudo.
+
+## Publicar
+Envie o conteúdo desta pasta para a raiz do repositório GitHub e mantenha GitHub Pages apontando para `main` e `/(root)`.
+
+## Próxima etapa para IA real
+Uma IA real exige um modelo executado em um servidor ou serviço de inferência. Não coloque chaves secretas no código do site nem no GitHub. A configuração de contas externas, chaves e pagamentos deve ser feita com um responsável adulto, respeitando os termos e limites de idade de cada serviço.
